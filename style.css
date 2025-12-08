@@ -2,3 +2,53 @@
     color: var(--SmartThemeQuoteColor);
     font-style: italic;
 }
+
+#npc-autocomplete-popup {
+    position: absolute;
+    z-index: 9999;
+    background-color: #141619c5; /* Dark background */
+    border: 1px solid #2c2f336e; /* Subtle border */
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+    max-height: 200px;
+    overflow-y: auto;
+    display: none; /* Hidden by default */
+    max-width: 300px;
+    backdrop-filter: blur(10px);
+}
+
+#npc-autocomplete-popup .autocomplete-item {
+    padding: 10px 15px;
+    color: #dcddde; /* Light text */
+    cursor: pointer;
+    border-bottom: 1px solid #1f212462; /* Separator */
+    font-size: 14px;
+    transition: background-color 0.2s ease;
+}
+
+#npc-autocomplete-popup .autocomplete-item:last-child {
+    border-bottom: none;
+}
+
+#npc-autocomplete-popup .autocomplete-item:hover,
+#npc-autocomplete-popup .autocomplete-item.selected {
+    background-color: #3b003e; /* Hover and selected effect */
+    color: white;
+    text-shadow: 0 0 5px rgba(249, 135, 253, 0.7);
+}
+
+/* Custom scrollbar for dark theme */
+#npc-autocomplete-popup::-webkit-scrollbar {
+    width: 8px;
+}
+
+#npc-autocomplete-popup::-webkit-scrollbar-track {
+    background: #2c2f33;
+}
+
+#npc-autocomplete-popup::-webkit-scrollbar-thumb {
+    background-color: #4f545c;
+    border-radius: 4px;
+    border: 2px solid #2c2f33;
+}
+
